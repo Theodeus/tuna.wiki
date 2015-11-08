@@ -25,7 +25,7 @@ You can then connect the tuna node to native Web Audio just as you would normall
 ```javascript
 var input = context.createGain();
 var output = context.createGain();
-gain.connect(chorus);
+input.connect(chorus);
 chorus.connect(output);
 ```
 
