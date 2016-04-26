@@ -174,7 +174,7 @@ var moog = new tuna.MoogFilter({
 A delay that bounces between the left and right channel.
 
 ```javascript
-var glitch = new tuna.PingPongDelay({
+var pingPongDelay = new tuna.PingPongDelay({
     wetLevel: 0.5, //0 to 1
     feedback: 0.3, //0 to 1
     delayTimeLeft: 150, //1 to 10000 (milliseconds)
