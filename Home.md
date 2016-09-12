@@ -84,7 +84,7 @@ var overdrive = new tuna.Overdrive({
 A compressor with the option to use automatic makeup gain.
 ```javascript
 var compressor = new tuna.Compressor({
-    threshold: 0.5,    //-100 to 0
+    threshold: -1,    //-100 to 0
     makeupGain: 1,     //0 and up
     attack: 1,         //0 to 1000
     release: 0,        //0 to 3000
