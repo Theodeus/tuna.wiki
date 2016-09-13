@@ -50,7 +50,7 @@ A delay effect with feedback and a lowpass filter applied to the delayed signal.
 ```javascript
 var delay = new tuna.Delay({
     feedback: 0.45,    //0 to 1+
-    delayTime: 150,    //how many milliseconds should the wet signal be delayed?
+    delayTime: 150,    //1 to 10000 milliseconds
     wetLevel: 0.25,    //0 to 1+
     dryLevel: 1,       //0 to 1+
     cutoff: 2000,      //cutoff frequency of the built in lowpass-filter. 20 to 22050
