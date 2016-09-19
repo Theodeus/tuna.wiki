@@ -85,7 +85,7 @@ A compressor with the option to use automatic makeup gain.
 ```javascript
 var compressor = new tuna.Compressor({
     threshold: -1,    //-100 to 0
-    makeupGain: 1,     //0 and up
+    makeupGain: 1,     //0 and up (in decibels)
     attack: 1,         //0 to 1000
     release: 0,        //0 to 3000
     ratio: 4,          //1 to 20
@@ -113,7 +113,7 @@ A basic filter.
 var filter = new tuna.Filter({
     frequency: 440, //20 to 22050
     Q: 1, //0.001 to 100
-    gain: 0, //-40 to 40
+    gain: 0, //-40 to 40 (in decibels)
     filterType: "lowpass", //lowpass, highpass, bandpass, lowshelf, highshelf, peaking, notch, allpass
     bypass: 0
 });
