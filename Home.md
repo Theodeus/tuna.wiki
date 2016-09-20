@@ -181,3 +181,19 @@ var pingPongDelay = new tuna.PingPongDelay({
     delayTimeRight: 200 //1 to 10000 (milliseconds)
 });
 ```
+
+A stereo panner.
+
+```javascript
+var panner = new tuna.Panner({
+    pan: 0 // -1 (left) to 1 (right)
+});
+```
+
+A basic gain.
+
+```javascript
+var gain = new tuna.Gain({
+    gain: 1 // 0 and up
+});
+```
