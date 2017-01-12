@@ -184,6 +184,8 @@ var pingPongDelay = new tuna.PingPongDelay({
 
 A stereo panner.
 
+**Note:** For this to work in Safari and IE, you need to polyfill `StereoPannerNode` using [stereo-panner-node](https://github.com/mohayonao/stereo-panner-node).
+
 ```javascript
 var panner = new tuna.Panner({
     pan: 0 // -1 (left) to 1 (right)
