@@ -73,7 +73,7 @@ var phaser = new tuna.Phaser({
 A basic overdrive effect.
 ```javascript
 var overdrive = new tuna.Overdrive({
-    outputGain: 0.5,         //0 to 1+
+    outputGain: 0,           //-42 to 0 in dB
     drive: 0.7,              //0 to 1
     curveAmount: 1,          //0 to 1
     algorithmIndex: 0,       //0 to 5, selects one of our drive algorithms
