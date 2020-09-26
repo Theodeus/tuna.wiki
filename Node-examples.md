@@ -1,5 +1,6 @@
 The nodes
 ====
+All values below are the default value you would get if you instantiate an effect without any settings passed as an argument.
 
 A basic chorus effect.
 ```javascript
@@ -17,7 +18,7 @@ A delay effect with feedback and a lowpass filter applied to the delayed signal.
 var delay = new tuna.Delay({
     feedback: 0.45,    //0 to 1+
     delayTime: 100,    //1 to 10000 milliseconds
-    wetLevel: 0.5,    //0 to 1+
+    wetLevel: 0.5,     //0 to 1+
     dryLevel: 1,       //0 to 1+
     cutoff: 20000,      //cutoff frequency of the built in lowpass-filter. 20 to 22050
     bypass: 0
@@ -53,10 +54,10 @@ var compressor = new tuna.Compressor({
     threshold: -20,    //-100 to 0
     makeupGain: 1,     //0 and up (in decibels)
     attack: 1,         //0 to 1000
-    release: 250,        //0 to 3000
+    release: 250,      //0 to 3000
     ratio: 4,          //1 to 20
     knee: 5,           //0 to 40
-    automakeup: false,  //true/false
+    automakeup: false, //true/false
     bypass: 0
 });
 ```
@@ -77,10 +78,10 @@ var convolver = new tuna.Convolver({
 A basic filter.
 ```javascript
 var filter = new tuna.Filter({
-    frequency: 800, //20 to 22050
-    Q: 1, //0.001 to 100
-    gain: 0, //-40 to 40 (in decibels)
-    filterType: "lowpass", //lowpass, highpass, bandpass, lowshelf, highshelf, peaking, notch, allpass
+    frequency: 800,         //20 to 22050
+    Q: 1,                   //0.001 to 100
+    gain: 0,                //-40 to 40 (in decibels)
+    filterType: "lowpass",  //lowpass, highpass, bandpass, lowshelf, highshelf, peaking, notch, allpass
     bypass: 0
 });
 ```
@@ -98,7 +99,7 @@ A basic tremolo.
 ```javascript
 var tremolo = new tuna.Tremolo({
     intensity: 0.3,    //0 to 1
-    rate: 5,         //0.001 to 8
+    rate: 5,           //0.001 to 8
     stereoPhase: 0,    //0 to 180
     bypass: 0
 });
