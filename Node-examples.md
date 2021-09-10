@@ -108,12 +108,12 @@ var tremolo = new tuna.Tremolo({
 A wahwah with an auto wah option.
 ```javascript
 var wahwah = new tuna.WahWah({
-    automode: true,                //true/false
+    automode: true,                  //true/false
     baseFrequency: 0.153,            //0 to 1
     excursionOctaves: 3.3,           //1 to 6
-    sweep: 0.35,                    //0 to 1
-    resonance: 19,                 //1 to 100
-    sensitivity: -0.5,              //-1 to 1
+    sweep: 0.35,                     //0 to 1
+    resonance: 19,                   //1 to 100
+    sensitivity: -0.5,               //-1 to 1
     bypass: 0
 });
 ```
