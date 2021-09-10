@@ -40,10 +40,10 @@ var phaser = new tuna.Phaser({
 A basic overdrive effect.
 ```javascript
 var overdrive = new tuna.Overdrive({
-    outputGain: 0,           //-42 to 0 in dB
-    drive: 1,                //0 to 1
-    curveAmount: 0.725,      //0 to 1
-    algorithmIndex: 0,       //0 to 5, selects one of the drive algorithms
+    outputGain: -9.154,           //-42 to 0 in dB
+    drive: 0.197,                 //0 to 1
+    curveAmount: 0.979,           //0 to 1
+    algorithmIndex: 0,            //0 to 5, selects one of the drive algorithms
     bypass: 0
 });
 ```
@@ -109,11 +109,11 @@ A wahwah with an auto wah option.
 ```javascript
 var wahwah = new tuna.WahWah({
     automode: true,                //true/false
-    baseFrequency: 0.5,            //0 to 1
-    excursionOctaves: 2,           //1 to 6
-    sweep: 0.2,                    //0 to 1
-    resonance: 10,                 //1 to 100
-    sensitivity: 0.5,              //-1 to 1
+    baseFrequency: 0.153,            //0 to 1
+    excursionOctaves: 3.3,           //1 to 6
+    sweep: 0.35,                    //0 to 1
+    resonance: 19,                 //1 to 100
+    sensitivity: -0.5,              //-1 to 1
     bypass: 0
 });
 ```
