@@ -10,7 +10,7 @@ var tuna = new Tuna(context);
 
 You need to pass the audio context you're using in your application. Tuna will be using it to create its effects.
 
-You create a new tuna node as such:
+You create a new Tuna node as such:
 
 ```javascript
 var chorus = new tuna.Chorus({
@@ -20,14 +20,17 @@ var chorus = new tuna.Chorus({
     bypass: 0
 });
 ```
-You can then connect the tuna node to native Web Audio just as you would normally:
+You can then connect the Tuna node to native Web Audio just as you would normally:
 
 ```javascript
+// Create regular Web Audio nodes
 var input = context.createGain();
 var output = context.createGain();
+
+// Use the Tuna node just like regular nodes
 input.connect(chorus);
 chorus.connect(output);
 ```
 
-Tuna nodes masquerades as a normal web audio nodes, so you can
+Tuna nodes mimics the API of normal Web Audio nodes, so you can
 seamlessly connect with AudioNodes created by the AudioContext.
