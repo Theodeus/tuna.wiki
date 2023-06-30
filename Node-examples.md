@@ -9,7 +9,7 @@ var chorus = new tuna.Chorus({
     feedback: 0.4,     //0 to 1+
     depth: 0.7,        //0 to 1
     delay: 0.0045,     //0 to 1
-    bypass: 0          //the value 1 starts the effect as bypassed, 0 or 1
+    bypass: false      //true or false
 });
 ```
 
@@ -21,7 +21,7 @@ var delay = new tuna.Delay({
     wetLevel: 0.5,     //0 to 1+
     dryLevel: 1,       //0 to 1+
     cutoff: 20000,      //cutoff frequency of the built in lowpass-filter. 20 to 22050
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -33,7 +33,7 @@ var phaser = new tuna.Phaser({
     feedback: 0.7,                 //0 to 1+
     stereoPhase: 40,               //0 to 180
     baseModulationFrequency: 700,  //500 to 1500
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -44,7 +44,7 @@ var overdrive = new tuna.Overdrive({
     drive: 0.197,                 //0 to 1
     curveAmount: 0.979,           //0 to 1
     algorithmIndex: 0,            //0 to 5, selects one of the drive algorithms
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -58,7 +58,7 @@ var compressor = new tuna.Compressor({
     ratio: 4,          //1 to 20
     knee: 5,           //0 to 40
     automakeup: false, //true/false
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -71,7 +71,7 @@ var convolver = new tuna.Convolver({
     wetLevel: 1,                            //0 to 1+
     level: 1,                               //0 to 1+, adjusts total output of both wet and dry
     impulse: "impulses/impulse_rev.wav",    //the path to your impulse response
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -82,7 +82,7 @@ var filter = new tuna.Filter({
     Q: 1,                   //0.001 to 100
     gain: 0,                //-40 to 40 (in decibels)
     filterType: "lowpass",  //lowpass, highpass, bandpass, lowshelf, highshelf, peaking, notch, allpass
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -91,7 +91,7 @@ A cabinet/speaker emulator.
 var cabinet = new tuna.Cabinet({
     makeupGain: 1,                                 //0 to 20
     impulsePath: "impulses/impulse_guitar.wav",    //path to your speaker impulse
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -101,7 +101,7 @@ var tremolo = new tuna.Tremolo({
     intensity: 0.3,    //0 to 1
     rate: 5,           //0.001 to 8
     stereoPhase: 0,    //0 to 180
-    bypass: 0
+    bypass: false
 });
 ```
 
@@ -114,7 +114,7 @@ var wahwah = new tuna.WahWah({
     sweep: 0.35,                     //0 to 1
     resonance: 19,                   //1 to 100
     sensitivity: -0.5,               //-1 to 1
-    bypass: 0
+    bypass: false
 });
 ```
 
