@@ -17,7 +17,7 @@ var chorus = new tuna.Chorus({
     rate: 1.5,
     feedback: 0.2,
     delay: 0.0045,
-    bypass: 0
+    bypass: false
 });
 ```
 You can then connect the Tuna node to native Web Audio just as you would normally:
