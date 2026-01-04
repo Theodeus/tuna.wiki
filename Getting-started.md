@@ -4,8 +4,9 @@ Usage
 Start by creating a new Tuna object like so:
 
 ```javascript
-var context = new AudioContext();
-var tuna = new Tuna(context);
+import Tuna from 'tunajs';
+const context = new AudioContext();
+const tuna = new Tuna(audioContext);
 ```
 
 You need to pass the audio context you're using in your application. Tuna will be using it to create its effects.
